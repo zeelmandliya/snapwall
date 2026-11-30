@@ -2,9 +2,11 @@
 
 A visitor photo slideshow. Visitors sign in with an email and a 4-digit PIN, upload photos from their phone, and the photos play on a TV or computer screen as soon as the upload finishes. Returning visitors see their earlier photos replayed too.
 
+**Local link:** http://localhost/demo/snapwall/public/index.php/
 **Deployed link:** _add here if you deploy (see ASSUMPTIONS.md, A23)._
 
 ## Features
+
 
 - **Create account page** (name, email, 4-digit PIN entered twice) and a sign-in page. Signing in never creates an account by accident; admins can close sign-ups in Settings
 - **One sign-in page for everyone.** Visitor details (email + 4-digit PIN) go to the upload side; the organiser's details (`ADMIN_EMAIL` + `ADMIN_PASSWORD` from `.env`) go to the admin panel
