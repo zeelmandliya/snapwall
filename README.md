@@ -2,7 +2,7 @@
 
 A visitor photo slideshow. Visitors sign in with an email and a 4-digit PIN, upload photos from their phone, and the photos play on a TV or computer screen as soon as the upload finishes. Returning visitors see their earlier photos replayed too.
 
-**Local link:** http://localhost/demo/snapwall/public/index.php/
+**Local link:** http://localhost/demo/snapwall/public/
 **Deployed link:** _add here if you deploy (see ASSUMPTIONS.md, A23)._
 
 ## Features
