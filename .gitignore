@@ -1,0 +1,9 @@
+.env
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/.last_cleanup
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+vendor/
+.DS_Store

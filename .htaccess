@@ -1,0 +1,3 @@
+# Apache (XAMPP): block direct browser access to everything except public/
+# (.env, database, src, storage, tests). public/.htaccess re-opens the web root.
+Require all denied
