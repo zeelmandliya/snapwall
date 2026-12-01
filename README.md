@@ -38,15 +38,6 @@ php -d upload_max_filesize=6M -d post_max_size=32M -d max_file_uploads=10 \
 
 The database file is created automatically on the first request.
 
-| Page | URL |
-|---|---|
-| Visitor sign-in and upload | http://localhost:8000/ |
-| The screen (open on the TV, double-click for full screen) | http://localhost:8000/display.php |
-| My photos | http://localhost:8000/my-photos.php |
-| Admin | sign in at http://localhost:8000/ with ADMIN_EMAIL and ADMIN_PASSWORD |
-
-To let phones reach it, run with `-S 0.0.0.0:8000` and open `http://<your-computer-ip>:8000/` on the phone (same Wi-Fi).
-
 ## Running with XAMPP (Apache)
 
 1. Copy the `snapwall` folder to `C:\xampp\htdocs\snapwall`.
